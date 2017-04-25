@@ -2,4 +2,4 @@ Welcome to the GoMovieDashboard wiki!
 
 ## Story Board
 
-![storyboard](http://oo8f7xkzp.bkt.clouddn.com/gomovie-storyboard.png)
+![storyboard](https://pic2.zhimg.com/v2-d2f323b1fb1eff7114489fda54b5a37d_b.png)
